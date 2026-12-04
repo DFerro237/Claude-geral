@@ -9,6 +9,7 @@ The common thread is deliverables that state their sources, declare their gaps a
 | Item | Type | What it is for |
 |---|---|---|
 | [`CLAUDE.md`](CLAUDE.md) | global instructions | A standard `~/.claude/CLAUDE.md`: precedence, response style, questions, files and git, writing, evidence, use of skills, output versioning, sanitizing delivered files, model and effort per task, and session retrospectives. |
+| [`projects-root/AGENTS.md`](projects-root/AGENTS.md) | projects folder instructions | The `~/Projects/AGENTS.md`, read by any AI (Claude, Codex, Gemini): one git per project, each project's `AGENTS.md` as the source of the common rules, several AIs on the same project (split by file, one working subfolder per AI, never revert someone else's work) and `STATUS.md` as the first read and the handoff. |
 | [`professional-spreadsheets`](skills/professional-spreadsheets/) | skill | Finance spreadsheets and models in Excel (valuation, DCF, projections, cash flow, budget, cap table) that keep structure, formulas, traceability and checks. |
 | [`create-professional-presentations`](skills/create-professional-presentations/) | skill | Consulting-style decks: action titles, structured text, sourced exhibits, plus a geometric checker for overlaps and margins. |
 | [`create-executive-summary`](skills/create-executive-summary/) | skill | Executive summary slides that condense context, conclusions, recommendation and decision so they stand on their own. |
@@ -25,7 +26,8 @@ The common thread is deliverables that state their sources, declare their gaps a
 1. Copy each folder under `skills/` into `~/.claude/skills/`, for example `~/.claude/skills/professional-spreadsheets/`.
 2. Copy `agents/fact-checker.md` into `~/.claude/agents/`.
 3. Put `CLAUDE.md` at `~/.claude/CLAUDE.md`. If you already have one, merge the sections you want instead of replacing it, and add your personal style rules where the file shows an example.
-4. For a new complex project, ask Claude to create it with the `project-structure` skill, which builds the folders, the READMEs, `AGENTS.md`, `CLAUDE.md` and `STATUS.md`. A simple project can stay a plain folder.
+4. Put `projects-root/AGENTS.md` at `~/Projects/AGENTS.md`, the folder that holds your projects. If you use another folder, adjust the path in `CLAUDE.md` too.
+5. For a new complex project, ask Claude to create it with the `project-structure` skill, which builds the folders, the READMEs, `AGENTS.md`, `CLAUDE.md` and `STATUS.md`. A simple project can stay a plain folder.
 
 Claude Code discovers skills and agents on the next session. Install only the items you need; each skill names the others it works with, and the cross-references assume the names used here.
 

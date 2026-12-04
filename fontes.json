@@ -1,7 +1,7 @@
 {
   "CLAUDE.md": {
     "fonte": "CLAUDE.md",
-    "sha256": "1ade193873ebe3b2c7366a16a9b0cb290d8d4cad3aece7682cab98b2a5e04630"
+    "sha256": "971e743bb3411a1b10cb9208a78227389fe3cf0f7ce274d968c28e34edfa3ae7"
   },
   "agents/fact-checker.md": {
     "fonte": "agents\\conferente-de-fatos.md",
@@ -102,5 +102,9 @@
   "skills/project-structure/references/readmes.md": {
     "fonte": "skills\\estrutura-de-projeto\\references\\readmes.md",
     "sha256": "08236f21b064474c8e4ca8d432c34d88f81171a698553e63eec0598e15d748bd"
+  },
+  "projects-root/AGENTS.md": {
+    "fonte": "..\\Projetos\\AGENTS.md",
+    "sha256": "bfd4b93617f5baa17d6faf5277368d68ac22d9459a83249a0f291e445b656f73"
   }
 }
