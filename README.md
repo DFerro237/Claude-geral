@@ -38,6 +38,6 @@ Claude Code discovers skills and agents on the next session. Install only the it
 - The scripts were written for Portuguese-speaking users: code identifiers and command-line flags are in Portuguese, while docstrings, help texts and messages are in English. Each `SKILL.md` documents the flags as they are.
 - Where a skill mentions your `CLAUDE.md`, it refers to the rules in the `CLAUDE.md` of this repository, or to the ones you define. The skills also work without it.
 
-## Author
+## Author and license
 
-Maintained by DFerro237.
+Maintained by DFerro237. MIT License (see [`LICENSE`](LICENSE)).
